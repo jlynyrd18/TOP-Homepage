@@ -1,3 +1,50 @@
+/*Base element tags*/
 body {
     background-color: white;
+}
+
+h1 {
+    text-align: center;
+}
+
+/*Header*/
+
+.head-container {
+    display: flex;
+    margin: 0 50px;
+}
+
+.head-img {
+    border-radius: 50%;
+}
+
+/*Projects*/
+#project-h2 {
+    text-align: center;
+}
+
+.project {
+    border: 1px solid black;
+    margin: 25px;
+    width: 25rem;
+    height: 25rem;
+}
+
+.project-container {
+    display: grid;
+    grid-template-columns: 25rem 25rem;
+    justify-content: space-evenly;
+}
+
+.screenshot {
+    height: 60%;
+    text-align: center;
+    border-bottom: 1px solid black;
+    margin-bottom: 10px;
+}
+
+/*Shared Classes*/
+.subheading {
+    font-size: 48px;
+    margin-left: 100px;
 }
